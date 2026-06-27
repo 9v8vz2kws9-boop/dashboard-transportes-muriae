@@ -1,0 +1,16 @@
+﻿pontos_essenciais_muriae(1);;;;
+id_ponto;nome;tipo;latitude;longitude
+1;Hospital São Paulo;hospital;-21.137747;-42.364521
+2;Casa de Saúde Santa Lúcia;hospital;-21.129111;-42.366842
+3;ProntoCor;hospital;-21.129426;-42.372706
+4;UPA 24 Horas;hospital;-21.133288;-42.380217
+5;Centro Administrativo Presidente Tancredo Neves;prefeitura;-21.127910;-42.370252
+6;DEMSUR;saneamento;-21.136190;-42.359697
+7;Corpo de Bombeiros;bombeiros;-21.124264;-42.367807
+8;Defesa Civil de Muriaé;defesa_civil;-21.124264;-42.367807
+9;Terminal Rodoviário de Muriaé;transporte;-21.128820;-42.369831
+10;Mercado Municipal Jorge Feres;abastecimento;-21.129000;-42.362826
+11;FUNDARTE;educacao_cultura;-21.128710;-42.370180
+12;Fórum Tabelião Pacheco de Medeiros;justica;-21.130812;-42.368529
+13;Polícia Militar;seguranca;-21.133884;-42.375012
+14;Fundação Cristiano Ferreira Varella;hospital;-21.111287;-42.383423
